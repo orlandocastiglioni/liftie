@@ -95,6 +95,21 @@ test("hunt-hollow marks the new site's pre-opening page with the badge's day", a
   });
 });
 
+test('hunt-hollow reads the moved-date badge on /hours (2026-12)', async () => {
+  await at('2026-12-03T20:00:00Z', async () => {
+    for (const rows of [
+      await liftsOf('hunt-hollow', 'hunt-hollow-2026-12.html'),
+      await trailsOf('hunt-hollow', 'hunt-hollow-2026-12.html')
+    ]) {
+      assert.equal(Object.keys(rows).length, 0);
+      assert.deepEqual(rows.suppressed, { reason: 'beforeOpening', date: '2026-12-12' });
+    }
+  });
+  await at('2026-12-12T15:00:00Z', async () => {
+    assert.equal((await trailsOf('hunt-hollow', 'hunt-hollow-2026-12.html')).suppressed, undefined);
+  });
+});
+
 test('lost-valley marks an all "None Open" page', async () => {
   const rows = await trailsOf('lost-valley', 'lost-valley-2026-11.html');
   assert.deepEqual(rows, []);
