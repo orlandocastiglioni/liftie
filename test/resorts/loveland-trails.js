@@ -15,11 +15,6 @@ trails('loveland', [
     level: 'green'
   },
   {
-    name: 'Catwalk',
-    status: 'open',
-    level: 'green'
-  },
-  {
     name: 'Mambo',
     status: 'open',
     level: 'green'
@@ -108,11 +103,6 @@ trails('loveland', [
     name: 'Over The Rainbow',
     status: 'closed',
     level: 'doubleBlack'
-  },
-  {
-    name: 'Tango Road',
-    status: 'open',
-    level: 'green'
   },
   {
     name: 'Turtle Creek',
@@ -211,11 +201,6 @@ trails('loveland', [
   },
   {
     name: 'Lower Creek Trail',
-    status: 'open',
-    level: 'green'
-  },
-  {
-    name: 'Fail Safe Catwalk',
     status: 'open',
     level: 'green'
   },
@@ -423,11 +408,6 @@ trails('loveland', [
     name: 'Porcupine Saddle',
     status: 'closed',
     level: 'doubleBlack'
-  },
-  {
-    name: 'Rookie Road',
-    status: 'closed',
-    level: 'blue'
   },
   {
     name: 'Patrol Bowl',

@@ -6,7 +6,7 @@ import { parseHtml } from '../../lib/lifts/parser.js';
 import parse from '../../lib/resorts/loveland/trails.js';
 import collect from '../../lib/trails/parse.js';
 
-// skiloveland.com/trail-lift-report/ on 2026-11-26, early season: 5 runs open.
+// skiloveland.com/trail-lift-report/ on 2026-11-26, early season: 5 rows open, Catwalk among them.
 // 'Take Off' is listed under both Chet's Dream and Lift 7 and was counted twice.
 const html = readFileSync(resolve(import.meta.dirname, 'example/loveland-2026-11-26.html'), 'utf8');
 
@@ -25,10 +25,10 @@ test('loveland trails are deduped by name', async () => {
   const names = list.map(t => t.name);
   assert.equal(new Set(names).size, names.length, 'no run listed twice');
   assert.equal(names.filter(n => n === 'Take Off').length, 1);
-  assert.equal(list.length, 94);
+  assert.equal(list.length, 90, '94 rows less the four cat-tracks and roads');
   assert.deepEqual(
     list.filter(t => t.status === 'open').map(t => t.name),
-    ['Take Off', 'Catwalk', 'Mambo', 'Home Run', 'Spillway']
+    ['Take Off', 'Mambo', 'Home Run', 'Spillway']
   );
 });
 
