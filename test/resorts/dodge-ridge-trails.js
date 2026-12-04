@@ -1,8 +1,10 @@
+import { rows } from '../../lib/resorts/dodge-ridge/trails.js';
 import trails from '../trails/index.js';
 
 // action=fetch_trail_data fragment captured 2026-08-05 (off season, so every
 // row reads 'closed'); it still pins the full 69-trail roster and the four
-// difficulty icons the plugin emits
+// difficulty icons the plugin emits. This reads the rows only; the lift gate
+// is covered in dodge-ridge-trails-2026-12-03.js
 trails(
   'dodge-ridge',
   [
@@ -76,5 +78,5 @@ trails(
     { name: 'Westside', status: 'closed', level: 'green' },
     { name: 'Woodstock', status: 'closed', level: 'black' }
   ],
-  { example: 'dodge-ridge-trails' }
+  { example: 'dodge-ridge-trails', descriptor: rows }
 );
