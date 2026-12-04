@@ -8,7 +8,9 @@ import collect from '../../lib/trails/parse.js';
 export default async function testTrails(name, expected, opts = {}) {
   const ext = opts.ext ?? 'html';
   const filename = resolve(import.meta.dirname, `../resorts/example/${opts.example ?? name}.${ext}`);
-  const { default: descriptor } = await import(`../../lib/resorts/${name}/trails.js`);
+  // an async (dom, fn) descriptor cannot run here; such a resort passes the
+  // synchronous row reader it is built on instead (dodge-ridge's rows)
+  const descriptor = opts.descriptor ?? (await import(`../../lib/resorts/${name}/trails.js`)).default;
 
   if (ext === 'json') {
     test(`${name} trails`, () => {
