@@ -110,6 +110,21 @@ test('hunt-hollow reads the moved-date badge on /hours (2026-12)', async () => {
   });
 });
 
+test('manning-park marks its empty pre-opening tables with the announced day', async () => {
+  await at('2026-12-03T20:00:00Z', async () => {
+    for (const rows of [
+      await liftsOf('manning-park', 'manning-park-2026-12.html'),
+      await trailsOf('manning-park', 'manning-park-2026-12.html')
+    ]) {
+      assert.equal(Object.keys(rows).length, 0);
+      assert.deepEqual(rows.suppressed, { reason: 'beforeOpening', date: '2026-12-12' });
+    }
+    // the in-season page, rows and all, is never marked
+    assert.equal((await liftsOf('manning-park', 'manning-park.html')).suppressed, undefined);
+    assert.equal((await trailsOf('manning-park', 'manning-park.html')).suppressed, undefined);
+  });
+});
+
 test('lost-valley marks an all "None Open" page', async () => {
   const rows = await trailsOf('lost-valley', 'lost-valley-2026-11.html');
   assert.deepEqual(rows, []);
