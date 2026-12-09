@@ -110,6 +110,26 @@ test('hunt-hollow reads the moved-date badge on /hours (2026-12)', async () => {
   });
 });
 
+test('hunt-hollow reads the opening day off the /hours calendar when the badge has no date', async () => {
+  // live 2026-12-09: badge "Opens Sat 8:30 AM · 37°" (no month or day); the
+  // calendar's first data-status="open" day is 2026-12-12. The page's
+  // "Current Slope Conditions" section says only "Check back for current
+  // slope conditions" - no lift or trail rows anywhere on the site.
+  await at('2026-12-09T17:00:00Z', async () => {
+    for (const rows of [
+      await liftsOf('hunt-hollow', 'hunt-hollow-2026-12-09.html'),
+      await trailsOf('hunt-hollow', 'hunt-hollow-2026-12-09.html')
+    ]) {
+      assert.equal(Object.keys(rows).length, 0);
+      assert.deepEqual(rows.suppressed, { reason: 'beforeOpening', date: '2026-12-12' });
+    }
+  });
+  // from opening day an empty board is no longer explained
+  await at('2026-12-12T15:00:00Z', async () => {
+    assert.equal((await liftsOf('hunt-hollow', 'hunt-hollow-2026-12-09.html')).suppressed, undefined);
+  });
+});
+
 test('manning-park marks its empty pre-opening tables with the announced day', async () => {
   await at('2026-12-03T20:00:00Z', async () => {
     for (const rows of [
