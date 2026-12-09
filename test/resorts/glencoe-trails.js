@@ -1,103 +1,30 @@
 import trails from '../trails/index.js';
 
+// same 2026-12-09 capture as the lift test (December 2026 .glencoe-runs-grid
+// markup), all Closed after hours. Red maps to black; Sledging Area has an
+// empty difficulty cell.
+const run = (name, level) => ({ name, status: 'closed', level });
+
 trails('glencoe', [
-  {
-    'name': 'Access Return',
-    'status': 'open',
-    'level': 'green'
-  },
-  {
-    'name': 'Bunny Run',
-    'status': 'open',
-    'level': 'blue'
-  },
-  {
-    'name': 'Canyon',
-    'status': 'closed',
-    'level': 'black'
-  },
-  {
-    'name': 'Happy Valley',
-    'status': 'open',
-    'level': 'blue'
-  },
-  {
-    'name': 'Etive Glades',
-    'status': 'open',
-    'level': 'blue'
-  },
-  {
-    'name': 'Fly Paper',
-    'status': 'closed',
-    'level': 'black'
-  },
-  {
-    'name': 'Main Basin',
-    'status': 'open',
-    'level': 'blue'
-  },
-  {
-    'name': 'Mugs Alley',
-    'status': 'open',
-    'level': 'green'
-  },
-  {
-    'name': 'Sledging Area',
-    'status': 'open'
-  },
-  {
-    'name': 'Coire Pollach Run',
-    'status': 'open',
-    'level': 'green'
-  },
-  {
-    'name': 'Plateau Run',
-    'status': 'open',
-    'level': 'green'
-  },
-  {
-    'name': 'Rannoch Glades',
-    'status': 'open',
-    'level': 'black'
-  },
-  {
-    'name': 'Spring Run',
-    'status': 'closed',
-    'level': 'black'
-  },
-  {
-    'name': 'The High Road',
-    'status': 'open',
-    'level': 'blue'
-  },
-  {
-    'name': 'The Low Road',
-    'status': 'open',
-    'level': 'green'
-  },
-  {
-    'name': 'The Wall',
-    'status': 'closed',
-    'level': 'black'
-  },
-  {
-    'name': 'Thrombosis',
-    'status': 'closed',
-    'level': 'black'
-  },
-  {
-    'name': 'Wall Crossover',
-    'status': 'closed',
-    'level': 'black'
-  },
-  {
-    'name': 'Beginners Run',
-    'status': 'open',
-    'level': 'green'
-  },
-  {
-    'name': 'Old Mugs Alley',
-    'status': 'open',
-    'level': 'green'
-  }
+  run('Plateau Run', 'green'),
+  run('The Low Road', 'green'),
+  run('Access Return', 'green'),
+  run('Mugs Alley', 'green'),
+  run('Bunny Run', 'blue'),
+  run('The High Road', 'blue'),
+  run('Thrombosis', 'black'),
+  run('Canyon', 'black'),
+  run('The Wall', 'black'),
+  run('Wall Crossover', 'black'),
+  run('Etive Glades', 'blue'),
+  run('Happy Valley', 'blue'),
+  run('Main Basin', 'blue'),
+  run('Rannoch Glades', 'black'),
+  run('Spring Run', 'black'),
+  run('Fly Paper', 'black'),
+  run('Beginners Run', 'green'),
+  run('Rankins Return', 'green'),
+  run('Coire Pollach Run', 'green'),
+  { name: 'Sledging Area', status: 'closed' },
+  run('Old Mugs Alley', 'green')
 ]);
