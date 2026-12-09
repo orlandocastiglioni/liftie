@@ -4,6 +4,7 @@
     "host": "https://bogusbasin.org",
     "pathname": "/your-mountain/trails-grooming/"
   },
+  "trails": true,
   "tags": [
     "Idaho"
   ],
