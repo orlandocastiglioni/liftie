@@ -1,0 +1,259 @@
+{
+  "success": true,
+  "conditions": {
+    "reportDate": "2026-12-20",
+    "lastUpdated": "2026-12-20 05:39 AM MST",
+    "mountainStatus": "Open",
+    "snow24": "4",
+    "snow48": "6",
+    "baseDepth": "23",
+    "seasonSnow": "",
+    "surfaceConditions": [
+      "Powder",
+      "Packed Powder",
+      "Machine Groomed"
+    ],
+    "liftsOpen": "4",
+    "liftsTotal": "4",
+    "trailsGroomed": "19",
+    "terrainOpen": "95"
+  },
+  "lifts": [
+    {
+      "id": "1",
+      "name": "Thunderhead",
+      "status": "Open",
+      "displayOrder": 1
+    },
+    {
+      "id": "2",
+      "name": "Olympic",
+      "status": "Open",
+      "displayOrder": 2
+    },
+    {
+      "id": "3",
+      "name": "Crystal",
+      "status": "Open",
+      "displayOrder": 3
+    },
+    {
+      "id": "4",
+      "name": "Magic Carpet",
+      "status": "Open",
+      "displayOrder": 4
+    }
+  ],
+  "grooming": [
+    {
+      "id": "1",
+      "name": "Never-ever Land",
+      "area": "Magic Carpet",
+      "groomed": true,
+      "displayOrder": 1
+    },
+    {
+      "id": "2",
+      "name": "Lakeside Run",
+      "area": "Thunderhead",
+      "groomed": true,
+      "displayOrder": 2
+    },
+    {
+      "id": "3",
+      "name": "The Glades",
+      "area": "Thunderhead",
+      "groomed": false,
+      "displayOrder": 3
+    },
+    {
+      "id": "4",
+      "name": "Badrock",
+      "area": "Thunderhead",
+      "groomed": false,
+      "displayOrder": 4
+    },
+    {
+      "id": "5",
+      "name": "Pochelon's Powder",
+      "area": "Thunderhead",
+      "groomed": false,
+      "displayOrder": 5
+    },
+    {
+      "id": "6",
+      "name": "Luna Bowl",
+      "area": "Thunderhead",
+      "groomed": false,
+      "displayOrder": 6
+    },
+    {
+      "id": "7",
+      "name": "Snowslip",
+      "area": "Thunderhead",
+      "groomed": false,
+      "displayOrder": 7
+    },
+    {
+      "id": "8",
+      "name": "Long Branch",
+      "area": "Thunderhead",
+      "groomed": true,
+      "displayOrder": 8
+    },
+    {
+      "id": "9",
+      "name": "Radar",
+      "area": "Thunderhead",
+      "groomed": true,
+      "displayOrder": 9
+    },
+    {
+      "id": "10",
+      "name": "Snowblower",
+      "area": "Thunderhead",
+      "groomed": false,
+      "displayOrder": 10
+    },
+    {
+      "id": "11",
+      "name": "Meadow",
+      "area": "Thunderhead",
+      "groomed": false,
+      "displayOrder": 11
+    },
+    {
+      "id": "12",
+      "name": "Damnation",
+      "area": "Thunderhead",
+      "groomed": true,
+      "displayOrder": 12
+    },
+    {
+      "id": "13",
+      "name": "Emmons Ridge",
+      "area": "Thunderhead",
+      "groomed": true,
+      "displayOrder": 13
+    },
+    {
+      "id": "14",
+      "name": "Little Salmon",
+      "area": "Thunderhead",
+      "groomed": false,
+      "displayOrder": 14
+    },
+    {
+      "id": "15",
+      "name": "Cold Camp",
+      "area": "Olympic",
+      "groomed": true,
+      "displayOrder": 15
+    },
+    {
+      "id": "16",
+      "name": "Widow Maker",
+      "area": "Olympic",
+      "groomed": true,
+      "displayOrder": 16
+    },
+    {
+      "id": "17",
+      "name": "Easy Out",
+      "area": "Olympic",
+      "groomed": true,
+      "displayOrder": 17
+    },
+    {
+      "id": "18",
+      "name": "Crossover",
+      "area": "Olympic",
+      "groomed": true,
+      "displayOrder": 18
+    },
+    {
+      "id": "19",
+      "name": "Rob's Run",
+      "area": "Olympic",
+      "groomed": true,
+      "displayOrder": 19
+    },
+    {
+      "id": "20",
+      "name": "Toilet Bowl",
+      "area": "Olympic",
+      "groomed": true,
+      "displayOrder": 20
+    },
+    {
+      "id": "21",
+      "name": "Short Branch",
+      "area": "Crystal",
+      "groomed": true,
+      "displayOrder": 21
+    },
+    {
+      "id": "22",
+      "name": "Clearcut",
+      "area": "Crystal",
+      "groomed": true,
+      "displayOrder": 22
+    },
+    {
+      "id": "23",
+      "name": "Blacktail Run",
+      "area": "Crystal",
+      "groomed": true,
+      "displayOrder": 23
+    },
+    {
+      "id": "24",
+      "name": "Independance Park",
+      "area": "Crystal",
+      "groomed": false,
+      "displayOrder": 24
+    },
+    {
+      "id": "25",
+      "name": "Tail Dragger",
+      "area": "Crystal",
+      "groomed": true,
+      "displayOrder": 25
+    },
+    {
+      "id": "26",
+      "name": "White River",
+      "area": "Crystal",
+      "groomed": true,
+      "displayOrder": 26
+    },
+    {
+      "id": "27",
+      "name": "Buck Snort",
+      "area": "Crystal",
+      "groomed": true,
+      "displayOrder": 27
+    },
+    {
+      "id": "28",
+      "name": "West Ridge",
+      "area": "Crystal",
+      "groomed": true,
+      "displayOrder": 28
+    },
+    {
+      "id": "29",
+      "name": "Cabinet View",
+      "area": "Crystal",
+      "groomed": false,
+      "displayOrder": 29
+    },
+    {
+      "id": "30",
+      "name": "Brady's Ridge",
+      "area": "Crystal",
+      "groomed": false,
+      "displayOrder": 30
+    }
+  ]
+}

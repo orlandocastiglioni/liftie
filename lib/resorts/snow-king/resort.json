@@ -2,13 +2,13 @@
   "name": "Snow King Mountain",
   "url": {
     "host": "https://snowkingmountain.com",
-    "pathname": "/mountain/conditions/"
-  },
-  "dataUrl": {
-    "host": "https://snowkingmountain.com",
-    "pathname": "/mtn-xml/"
+    "pathname": "/mountain/conditions/",
+    "via": "flaresolverr"
   },
   "trails": true,
+  "no": {
+    "lifts": true
+  },
   "tags": [
     "Wyoming"
   ],

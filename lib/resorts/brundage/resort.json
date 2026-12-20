@@ -2,7 +2,8 @@
   "name": "Brundage Mountain Resort",
   "url": {
     "host": "https://brundage.com",
-    "pathname": "/grooming-report/"
+    "pathname": "/grooming-report/",
+    "via": "flaresolverr"
   },
   "trails": true,
   "tags": [
