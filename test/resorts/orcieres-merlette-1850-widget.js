@@ -28,6 +28,7 @@ test('orcieres widget: legend labels map to liftie states, unknown ones to nothi
   assert.equal(statusOf('Open'), 'open');
   assert.equal(statusOf('temporarily closed'), 'hold');
   assert.equal(statusOf('opening forecast'), 'scheduled');
+  assert.equal(statusOf('should open'), 'scheduled');
   assert.equal(statusOf('?'), undefined);
   assert.equal(statusOf(''), undefined);
 });
