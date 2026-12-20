@@ -1,0 +1,25 @@
+{
+  "name": "Crested Butte Nordic",
+  "url": {
+    "host": "https://cbnordic.org",
+    "pathname": "/trails"
+  },
+  "trails": {
+    "host": "https://nordic-pulse.com",
+    "pathname": "/ski-areas/US/CO/Crested-Butte",
+    "query": {
+      "embed": "true"
+    }
+  },
+  "no": {
+    "lifts": true
+  },
+  "tags": [
+    "Colorado",
+    "Nordic"
+  ],
+  "ll": [
+    -106.9894086,
+    38.8670986
+  ]
+}

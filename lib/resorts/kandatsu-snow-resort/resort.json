@@ -1,0 +1,32 @@
+{
+  "name": "Kandatsu Snow Resort",
+  "url": {
+    "host": "https://www.kandatsu.com",
+    "pathname": "/course-guide/"
+  },
+  "api": {
+    "host": "https://web-api.yukiyama.biz",
+    "pathname": "/web-api/latest-facility/backward",
+    "query": {
+      "skiareaId": "153",
+      "facilityType": "lift"
+    }
+  },
+  "trails": {
+    "host": "https://web-api.yukiyama.biz",
+    "pathname": "/web-api/latest-facility/backward",
+    "query": {
+      "skiareaId": "153",
+      "facilityType": "course"
+    },
+    "json": true
+  },
+  "tags": [
+    "Japan",
+    "Niigata"
+  ],
+  "ll": [
+    138.809765,
+    36.903254
+  ]
+}

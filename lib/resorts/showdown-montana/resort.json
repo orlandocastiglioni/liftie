@@ -1,0 +1,22 @@
+{
+  "name": "Showdown Montana",
+  "url": {
+    "host": "https://www.showdownmontana.com",
+    "pathname": "/grooming-report-trail-status"
+  },
+  "dataUrl": {
+    "host": "https://showdown-task.web.app",
+    "pathname": "/trail-status.js"
+  },
+  "trails": {
+    "host": "https://showdown-task.web.app",
+    "pathname": "/trail-status.js"
+  },
+  "tags": [
+    "Montana"
+  ],
+  "ll": [
+    -110.708369,
+    46.836067
+  ]
+}
