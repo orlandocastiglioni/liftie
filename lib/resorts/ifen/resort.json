@@ -2,7 +2,7 @@
   "name": "Ifen (Oberstdorf Kleinwalsertal)",
   "url": {
     "host": "https://www.ok-bergbahnen.com",
-    "pathname": "/skigebiete/status-anlagen-pisten-wege/"
+    "pathname": "/info-service/anlagen-pistenstatus/"
   },
   "trails": true,
   "tags": [
