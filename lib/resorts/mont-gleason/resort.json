@@ -1,0 +1,18 @@
+{
+  "name": "Mont Gleason",
+  "url": {
+    "host": "https://www.montgleason.ca",
+    "pathname": "/montagne/montagne/conditions/"
+  },
+  "trails": true,
+  "no": {
+    "lifts": true
+  },
+  "tags": [
+    "Quebec"
+  ],
+  "ll": [
+    -71.96221,
+    45.93044
+  ]
+}

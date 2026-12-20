@@ -1,0 +1,17 @@
+{
+  "name": "Skigebiet Heiligenblut-Großglockner",
+  "url": {
+    "host": "https://heiligenblut.at",
+    "pathname": "/en/winter/skigebiet-grossglockner-heiligenblut/"
+  },
+  "trails": true,
+  "tags": [
+    "Alps",
+    "Austria",
+    "Carinthia"
+  ],
+  "ll": [
+    12.8383713,
+    47.0405002
+  ]
+}

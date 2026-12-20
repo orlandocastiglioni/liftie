@@ -1,0 +1,15 @@
+{
+  "name": "Sandia Peak Ski Area",
+  "url": {
+    "host": "https://sandia.ski",
+    "pathname": "/snow-report/"
+  },
+  "trails": true,
+  "tags": [
+    "New Mexico"
+  ],
+  "ll": [
+    -106.41445,
+    35.20711
+  ]
+}

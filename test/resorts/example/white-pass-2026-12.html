@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<template data-consent-scripts></template>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hours & Lifts | White Pass Ski Area</title>
+<meta name="description" content="White Pass is open daily throughout the winter season, including holidays, weather and snow conditions permitting. Base area lifts: 8:45 am – 4:00 pm daily">
+<meta property="og:description" content="White Pass is open daily throughout the winter season, including holidays, weather and snow conditions permitting. Base area lifts: 8:45 am – 4:00 pm daily">
+<meta name="twitter:description" content="White Pass is open daily throughout the winter season, including holidays, weather and snow conditions permitting. Base area lifts: 8:45 am – 4:00 pm daily">
+<meta name="application-name" content="&nbsp;"/>
+<meta name="msapplication-TileColor" content="#FFFFFF">
+<meta name="msapplication-TileImage" content="https://whitepass-cdn.nyc3.cdn.digitaloceanspaces.com/icons/mstile-144x144.png">
+<meta name="msapplication-square70x70logo" content="https://whitepass-cdn.nyc3.cdn.digitaloceanspaces.com/icons/mstile-70x70.png">
+<meta name="msapplication-square150x150logo" content="https://whitepass-cdn.nyc3.cdn.digitaloceanspaces.com/icons/mstile-150x150.png">
+<meta name="msapplication-wide310x150logo" content="https://whitepass-cdn.nyc3.cdn.digitaloceanspaces.com/icons/mstile-310x150.png">
+<meta name="msapplication-square310x310logo" content="https://whitepass-cdn.nyc3.cdn.digitaloceanspaces.com/icons/mstile-310x310.png">
+<noscript></noscript>
+<template data-consent-scripts><!-- Facebook Pixel Code -->
+<!-- End Facebook Pixel Code -->
+<!-- Google tag (gtag.js) -->
+</template>
+</head>
+<body class="font-poppins leading-normal antialiased">
+    <div id="app">
+        <header class="fixed top-0 z-20 w-full min-h-24">
+                        <nav class="bg-wp-dark-blue text-white relative" aria-label="Main">
+    <div class="container relative flex items-center justify-between h-24 px-4 sm:px-6">
+        <div class="flex items-center gap-4 shrink-0">
+            <button class="flex items-center outline-none hover:text-wp-light-blue" type="button" @click="megaMenuOpen = !megaMenuOpen; searchOpen = false" :aria-expanded="megaMenuOpen" aria-label="Menu">
+                <span v-show="!megaMenuOpen"><svg></svg>
+        </span>
+                <span v-show="megaMenuOpen" v-cloak><svg></svg>
+        </span>
+            </button>
+        </div>
+        <a href="/" class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" aria-label="White Pass home">
+            <svg></svg>
+                </a>
+        <div class="flex items-center shrink-0">
+            <div class="hidden lg:block lg:w-[132px] mr-6" data-fragment data-url="https://skiwhitepass.com/fragments/conditions-snapshot"></div>
+            <button class="flex items-center mr-4 outline-none hover:text-wp-light-blue" type="button" @click="searchOpen = !searchOpen; megaMenuOpen = false" aria-label="Search">
+                <svg></svg>
+                    </button>
+            <a class="hidden sm:inline-flex btn button-orange btn-sm" href="https://estore.skiwhitepass.com" target="_blank" rel="noopener">Book Now</a>
+        </div>
+    </div>
+    <transition name="mega">
+        <div v-show="megaMenuOpen" v-cloak class="fixed inset-x-0 top-24 bottom-0 z-30 bg-wp-dark-blue overflow-y-auto overscroll-contain">
+            <div class="container px-6 py-8 lg:py-12">
+                <div class="lg:hidden mb-8 min-h-10" data-fragment data-url="https://skiwhitepass.com/fragments/conditions-snapshot"></div>
+                <a class="sm:hidden btn button-orange btn-sm w-full justify-center mb-8" href="https://estore.skiwhitepass.com" target="_blank" rel="noopener">Book Now</a>
+                <ul class="lg:hidden">
+                                        <li class="border-t border-white/15 last:border-b">
+                                                <button type="button" class="group flex w-full items-center justify-between gap-4 py-5 text-left outline-none" @click="toggleMegaAccordion(0)" :aria-expanded="megaAccordion === 0">
+                            <span class="font-yumex font-extrabold uppercase text-2xl group-hover:text-wp-orange text-wp-orange">The Mountain</span>
+                            <svg></svg>
+                        </button>
+                        <div class="accordion-panel" :class="{ 'is-open': megaAccordion === 0 }">
+                            <div class="overflow-hidden">
+                                <ul class="pb-5 space-y-3">
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/the-mountain/snow-report">Current Conditions</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/the-mountain/trail-maps">Trail Maps</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/the-mountain/white-pass-parks">Terrain Parks</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/the-mountain/nordic">Nordic</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/the-mountain/safety">Mountain Safety</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/the-mountain/hours-and-lifts">Hours &amp; Lifts</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="https://skiwhitepass.com/the-mountain/uphill-travel-policy">Uphill Travel Policy</a></li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                                            </li>
+                                        <li class="border-t border-white/15 last:border-b">
+                                                <button type="button" class="group flex w-full items-center justify-between gap-4 py-5 text-left outline-none" @click="toggleMegaAccordion(1)" :aria-expanded="megaAccordion === 1">
+                            <span class="font-yumex font-extrabold uppercase text-2xl group-hover:text-wp-orange">Learning &amp; Rentals</span>
+                            <svg></svg>
+                        </button>
+                        <div class="accordion-panel" :class="{ 'is-open': megaAccordion === 1 }">
+                            <div class="overflow-hidden">
+                                <ul class="pb-5 space-y-3">
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/group-private-instruction">Lessons</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/rental-equipment">Rentals</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/basecamp-learning-center">Base Camp Learning Center</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/first-tracks">First Tracks</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/kids-clinic">Kids&#039; Clinic</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/wp-ski-and-snowboard-club">Team White Pass</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/sno-go-ski-bike-mountain-tours">SNO-GO Ski Bike Mountain Tours</a></li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                                            </li>
+                                        <li class="border-t border-white/15 last:border-b">
+                                                <button type="button" class="group flex w-full items-center justify-between gap-4 py-5 text-left outline-none" @click="toggleMegaAccordion(2)" :aria-expanded="megaAccordion === 2">
+                            <span class="font-yumex font-extrabold uppercase text-2xl group-hover:text-wp-orange">Plan &amp; Discover</span>
+                            <svg></svg>
+                        </button>
+                        <div class="accordion-panel" :class="{ 'is-open': megaAccordion === 2 }">
+                            <div class="overflow-hidden">
+                                <ul class="pb-5 space-y-3">
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/for-the-family/first-day-checklist">First Day Guide</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/the-mountain/getting-here-around">Getting Here &amp; Around</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/lodging-and-dining">Dining &amp; Lodging</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/lodging-and-dining/rv-parking">Overnight RV Parking</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/for-the-family/faq">FAQs</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/shopping">Shopping</a></li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                                            </li>
+                                        <li class="border-t border-white/15 last:border-b">
+                                                <button type="button" class="group flex w-full items-center justify-between gap-4 py-5 text-left outline-none" @click="toggleMegaAccordion(3)" :aria-expanded="megaAccordion === 3">
+                            <span class="font-yumex font-extrabold uppercase text-2xl group-hover:text-wp-orange">Tickets &amp; Passes</span>
+                            <svg></svg>
+                        </button>
+                        <div class="accordion-panel" :class="{ 'is-open': megaAccordion === 3 }">
+                            <div class="overflow-hidden">
+                                <ul class="pb-5 space-y-3">
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/the-mountain/lift-tickets">Lift Tickets</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/the-mountain/season-passes">Season Passes</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/the-mountain/indypass">Visiting Passholder Program</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/discount-packages">Deals &amp; Packages</a></li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                                            </li>
+                                        <li class="border-t border-white/15 last:border-b">
+                                                <button type="button" class="group flex w-full items-center justify-between gap-4 py-5 text-left outline-none" @click="toggleMegaAccordion(4)" :aria-expanded="megaAccordion === 4">
+                            <span class="font-yumex font-extrabold uppercase text-2xl group-hover:text-wp-orange">Events &amp; News</span>
+                            <svg></svg>
+                        </button>
+                        <div class="accordion-panel" :class="{ 'is-open': megaAccordion === 4 }">
+                            <div class="overflow-hidden">
+                                <ul class="pb-5 space-y-3">
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/news">News</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/events">Events Calendar</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/events/winter-carnival">Winter Carnival</a></li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                                            </li>
+                                        <li class="border-t border-white/15 last:border-b">
+                                                <button type="button" class="group flex w-full items-center justify-between gap-4 py-5 text-left outline-none" @click="toggleMegaAccordion(5)" :aria-expanded="megaAccordion === 5">
+                            <span class="font-yumex font-extrabold uppercase text-2xl group-hover:text-wp-orange">About Us</span>
+                            <svg></svg>
+                        </button>
+                        <div class="accordion-panel" :class="{ 'is-open': megaAccordion === 5 }">
+                            <div class="overflow-hidden">
+                                <ul class="pb-5 space-y-3">
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/local-ownership">Local Ownership</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/community-partnerships">Community Partnerships</a></li>
+                                                                        <li><a class="font-poppins text-base text-white/80 hover:text-wp-orange" href="/the-mountain/jobs">Jobs</a></li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                                            </li>
+                                    </ul>
+                <div class="hidden lg:block lg:columns-3 gap-x-10">
+                                        <div class="break-inside-avoid border-t border-white/20 pt-5 pb-10">
+                        <span class="font-yumex font-extrabold uppercase text-xl block mb-4 text-wp-orange">The Mountain</span>
+                                                <ul class="space-y-2.5">
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/the-mountain/snow-report">Current Conditions</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/the-mountain/trail-maps">Trail Maps</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/the-mountain/white-pass-parks">Terrain Parks</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/the-mountain/nordic">Nordic</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/the-mountain/safety">Mountain Safety</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/the-mountain/hours-and-lifts">Hours &amp; Lifts</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="https://skiwhitepass.com/the-mountain/uphill-travel-policy">Uphill Travel Policy</a></li>
+                                                    </ul>
+                                            </div>
+                                        <div class="break-inside-avoid border-t border-white/20 pt-5 pb-10">
+                        <span class="font-yumex font-extrabold uppercase text-xl block mb-4">Learning &amp; Rentals</span>
+                                                <ul class="space-y-2.5">
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/group-private-instruction">Lessons</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/rental-equipment">Rentals</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/basecamp-learning-center">Base Camp Learning Center</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/first-tracks">First Tracks</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/kids-clinic">Kids&#039; Clinic</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/wp-ski-and-snowboard-club">Team White Pass</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/sno-go-ski-bike-mountain-tours">SNO-GO Ski Bike Mountain Tours</a></li>
+                                                    </ul>
+                                            </div>
+                                        <div class="break-inside-avoid border-t border-white/20 pt-5 pb-10">
+                        <span class="font-yumex font-extrabold uppercase text-xl block mb-4">Plan &amp; Discover</span>
+                                                <ul class="space-y-2.5">
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/for-the-family/first-day-checklist">First Day Guide</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/the-mountain/getting-here-around">Getting Here &amp; Around</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/lodging-and-dining">Dining &amp; Lodging</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/lodging-and-dining/rv-parking">Overnight RV Parking</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/for-the-family/faq">FAQs</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/shopping">Shopping</a></li>
+                                                    </ul>
+                                            </div>
+                                        <div class="break-inside-avoid border-t border-white/20 pt-5 pb-10">
+                        <span class="font-yumex font-extrabold uppercase text-xl block mb-4">Tickets &amp; Passes</span>
+                                                <ul class="space-y-2.5">
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/the-mountain/lift-tickets">Lift Tickets</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/the-mountain/season-passes">Season Passes</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/the-mountain/indypass">Visiting Passholder Program</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/lessons-and-rentals/discount-packages">Deals &amp; Packages</a></li>
+                                                    </ul>
+                                            </div>
+                                        <div class="break-inside-avoid border-t border-white/20 pt-5 pb-10">
+                        <span class="font-yumex font-extrabold uppercase text-xl block mb-4">Events &amp; News</span>
+                                                <ul class="space-y-2.5">
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/news">News</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/events">Events Calendar</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/events/winter-carnival">Winter Carnival</a></li>
+                                                    </ul>
+                                            </div>
+                                        <div class="break-inside-avoid border-t border-white/20 pt-5 pb-10">
+                        <span class="font-yumex font-extrabold uppercase text-xl block mb-4">About Us</span>
+                                                <ul class="space-y-2.5">
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/local-ownership">Local Ownership</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/community-partnerships">Community Partnerships</a></li>
+                                                        <li><a class="font-poppins text-sm text-white/80 hover:text-wp-orange" href="/the-mountain/jobs">Jobs</a></li>
+                                                    </ul>
+                                            </div>
+                                    </div>
+            </div>
+        </div>
+    </transition>
+    <transition name="fade">
+        <div v-show="searchOpen" v-cloak class="absolute top-full inset-x-0 z-30 w-full bg-wp-dark-blue border-t border-white/10 shadow-2xl">
+            <div class="container max-w-3xl px-4 pt-10 pb-12 sm:px-16">
+                <div class="search-form">
+    <form action="/search" role="search">
+        <div class="flex">
+            <input class="bg-white text-base text-wp-dark-blue border border-gray-50 outline-none focus:border-wp-orange focus:ring-wp-orange flex-1" type="search" name="q" placeholder="Search" aria-label="Search this site" value="">
+            <button class="btn button-green py-2.5" type="submit">Search</button>
+        </div>
+    </form>
+</div>
+                                                <div class="quick-links mt-6">
+                    <span class="font-yumex uppercase font-bold text-2xl text-white block my-4">Quick Links</span>
+                                            <a class="font-poppins font-normal text-base text-white block px-2 py-1 normal-case hover:text-wp-light-blue" href="/the-mountain/snow-report">Current Conditions</a>
+                                            <a class="font-poppins font-normal text-base text-white block px-2 py-1 normal-case hover:text-wp-light-blue" href="/the-mountain">The Mountain</a>
+                                            <a class="font-poppins font-normal text-base text-white block px-2 py-1 normal-case hover:text-wp-light-blue" href="/mountain-cams">Mountain Cams</a>
+                                            <a class="font-poppins font-normal text-base text-white block px-2 py-1 normal-case hover:text-wp-light-blue" href="/the-mountain/lift-tickets">Lift Tickets</a>
+                                            <a class="font-poppins font-normal text-base text-white block px-2 py-1 normal-case hover:text-wp-light-blue" href="/lodging-and-dining/rv-parking">RV Parking</a>
+                                    </div>
+                                            </div>
+        </div>
+    </transition>
+</nav>
+        </header>
+        <main role="main" class="bg-white mt-24">
+<section class="marquee relative">
+    <div class="w-full overflow-hidden">
+        <img
+            class="w-full "
+            src="/img/asset/YXNzZXRzLzIwMjIvMTYwMHdfNjAwaC9GYXJFYXN0U3VucmlzZS5qcGc/FarEastSunrise.jpg?w=1280&amp;fit=max&amp;fm=webp&amp;q=75&amp;s=0bf326bfae94297655be01b73b8cd9c3"
+             srcset="/img/asset/YXNzZXRzLzIwMjIvMTYwMHdfNjAwaC9GYXJFYXN0U3VucmlzZS5qcGc/FarEastSunrise.jpg?w=640&amp;fit=max&amp;fm=webp&amp;q=75&amp;s=a1fdc3bd1ab6f3bc3367fc9b33e8bfd5 640w, /img/asset/YXNzZXRzLzIwMjIvMTYwMHdfNjAwaC9GYXJFYXN0U3VucmlzZS5qcGc/FarEastSunrise.jpg?w=960&amp;fit=max&amp;fm=webp&amp;q=75&amp;s=8b9c1a79d4ff294e06649dae828d3c1e 960w, /img/asset/YXNzZXRzLzIwMjIvMTYwMHdfNjAwaC9GYXJFYXN0U3VucmlzZS5qcGc/FarEastSunrise.jpg?w=1280&amp;fit=max&amp;fm=webp&amp;q=75&amp;s=0bf326bfae94297655be01b73b8cd9c3 1280w, /img/asset/YXNzZXRzLzIwMjIvMTYwMHdfNjAwaC9GYXJFYXN0U3VucmlzZS5qcGc/FarEastSunrise.jpg?w=1600&amp;fit=max&amp;fm=webp&amp;q=75&amp;s=ca5ded100d9b77421eddb0c7a6f0c696 1600w" sizes="100vw"              width="1600" height="600"             alt="sunrise on chirlift"
+        >
+            </div>
+        <div class="absolute right-0 bottom-6 sm:bottom-24 left-8 xl:bottom-36 xl:left-24">
+        <div class="caption dark-green">
+            <div class="caption-text font-yumex uppercase text-3xl sm:text-6xl xl:text-7xl xl:ml-36"><span class="block line-0">.</span></div>
+        </div>
+    </div>
+    </section>
+                <section class="intro bg-wp-tan relative overflow-hidden py-12">
+    <span class="ornament bg-wp-light-blue pointer-events-none absolute top-[10px] right-[10px] w-20 sm:w-28 lg:w-32 aspect-[77/60]" style="-webkit-mask-image:url('/images/snowflakes-right.svg');mask-image:url('/images/snowflakes-right.svg')" aria-hidden="true"></span>
+    <div class="container relative z-10 px-8 md:px-0">
+                <div class="prose prose-lg text-left mx-6 max-w-none md:mx-auto">
+                            <h2>HOURS &amp; LIFTS</h2><p>White Pass is open daily throughout the winter season, including holidays, weather and snow conditions permitting.</p><p><strong>Base area lifts:</strong> 8:45 am – 4:00 pm daily</p><p><strong>Day Lodge breakfast:</strong> Opens at 7:15 am</p><p><strong>All other skier services:</strong> 8:00 am – 4:00 pm daily</p><p><strong>Paradise Basin, High Camp, Basin Quad, and Couloir Express:</strong> Close promptly at 3:15 pm daily</p><p>Our lifts access 1,402 acres of terrain.</p>
+            </div>
+                <div class="button-row flex flex-col items-center justify-center sm:flex-row mt-4">
+        <a class="btn w-full m-1 block text-center sm:inline-block sm:w-auto button-orange" href="/the-mountain/snow-report">Check the Snow Report</a>
+        <a class="btn w-full m-1 block text-center sm:inline-block sm:w-auto button-orange" href="/the-mountain/trail-maps">View our Trail Maps</a>
+    </div>
+            </div>
+</section>
+                <section class="py-16">
+    <div class="container px-8 xl:px-0 xl:max-w-6xl text-left">
+        <div class="content prose max-w-none">
+                            <table><tbody><tr><th rowspan="1" colspan="1" data-colwidth="159"><p>Lifts</p></th><th rowspan="1" colspan="1"><p>Status</p></th><th rowspan="1" colspan="1"><p>Length</p></th><th rowspan="1" colspan="1"><p>Ride/Time Minutes</p></th><th rowspan="1" colspan="1"><p>Vertical</p></th></tr><tr><td rowspan="1" colspan="1" data-colwidth="159"><p><strong>Great White Express</strong></p></td><td rowspan="1" colspan="1"><p><strong><em>OPEN</em></strong></p></td><td rowspan="1" colspan="1"><p>5,250’</p></td><td rowspan="1" colspan="1"><p>5:26</p></td><td rowspan="1" colspan="1"><p>1,500’</p></td></tr><tr><td rowspan="1" colspan="1" data-colwidth="159"><p><strong>Couloir Express</strong></p></td><td rowspan="1" colspan="1"><p><strong><em>OPEN</em></strong></p></td><td rowspan="1" colspan="1"><p>4,200’</p></td><td rowspan="1" colspan="1"><p>4:26</p></td><td rowspan="1" colspan="1"><p>990’</p></td></tr><tr><td rowspan="1" colspan="1" data-colwidth="159"><p><strong>Basin Quad</strong></p></td><td rowspan="1" colspan="1"><p><strong><em>OPEN</em></strong></p></td><td rowspan="1" colspan="1"><p>3,650’</p></td><td rowspan="1" colspan="1"><p>8:12</p></td><td rowspan="1" colspan="1"><p>675’</p></td></tr><tr><td rowspan="1" colspan="1" data-colwidth="159"><p><strong>Far East Triple</strong></p></td><td rowspan="1" colspan="1"><p><strong><em>OPEN</em></strong></p></td><td rowspan="1" colspan="1"><p>2,500’</p></td><td rowspan="1" colspan="1"><p>6:00</p></td><td rowspan="1" colspan="1"><p>450’</p></td></tr><tr><td rowspan="1" colspan="1" data-colwidth="159"><p><strong>4 The Birds (Chair 4)*</strong></p></td><td rowspan="1" colspan="1"><p><strong><em>ON HOLD</em></strong></p></td><td rowspan="1" colspan="1"><p>2,804’</p></td><td rowspan="1" colspan="1"><p>6:30</p></td><td rowspan="1" colspan="1"><p>720’</p></td></tr><tr><td rowspan="1" colspan="1" data-colwidth="159"><p><strong>Long Carpet</strong></p></td><td rowspan="1" colspan="1"><p><strong><em>OPEN</em></strong></p></td><td rowspan="1" colspan="1"><p>380’</p></td><td rowspan="1" colspan="1"><p>2:20</p></td><td rowspan="1" colspan="1"><p>70’</p></td></tr><tr><td rowspan="1" colspan="1" data-colwidth="159"><p><strong>Medium Carpet</strong></p></td><td rowspan="1" colspan="1"><p><strong><em>OPEN</em></strong></p></td><td rowspan="1" colspan="1"><p>200&#039;</p></td><td rowspan="1" colspan="1"><p>:55</p></td><td rowspan="1" colspan="1"><p>25’</p></td></tr><tr><td rowspan="1" colspan="1" data-colwidth="159"><p><strong>Small Carpet</strong></p></td><td rowspan="1" colspan="1"><p><strong><em>ON  HOLD</em></strong></p></td><td rowspan="1" colspan="1"><p>120&#039;</p></td><td rowspan="1" colspan="1"><p>:45</p></td><td rowspan="1" colspan="1"><p>15&#039;</p></td></tr></tbody></table><p>4 The Birds (Chair 4)* open Friday - Monday &amp; Holidays</p><h5>Alpine Skiing</h5><ul><li><p>Open daily, conditions permitting. Always check the snow report before coming to the mountain.</p></li></ul><hr><h5>Nordic Center</h5><ul><li><p>Operates Friday through Monday plus holidays.</p></li></ul><hr><h5>Night Skiing - 4 pm until 8 pm unless otherwise noted.</h5><ul><li><p>December 26 / 31*</p></li><li><p>January 2 / 9 / 16 / 17 / 23 / 30</p></li><li><p>February 6/ 13 / 20 / 27</p><p></p><p>*New York New Year&#039;s Eve Night Ski - ride until 9 pm!</p></li></ul>
+            </div>
+    </div>
+</section>
+                <section class="blocks sm:py-12">
+    <div class="container">
+                <div class="sm:grid sm:gap-4 sm:grid-cols-2 sm:grid-rows-1">
+                        <div class="block sm:flex sm:flex-col pb-6">
+                <div class="flex-1">
+                                        <div class="mb-4">
+                                                <a href="https://d2iw90bb10toin.cloudfront.net/11MARKETING/MARKETINGtrailMAPS/ALpineMap2324ForLink.jpg" aria-label="White Pass Trail Map">
+                            <img class="w-full h-full object-cover" src="https://whitepass-cdn.nyc3.cdn.digitaloceanspaces.com/images/content/AlpineMap2324-1709931066.jpg" alt="alpine map">
+                        </a>
+                                            </div>
+                    <div class="prose px-6 xl:px-0">
+                        <h5>White Pass Trail Map <br></h5>
+                    </div>
+                </div>
+                                <div class="mt-4 px-6 xl:px-0">
+                    <p><a class="btn button-green-outline" href="https://d2iw90bb10toin.cloudfront.net/11MARKETING/MARKETINGtrailMAPS/ALpineMap2324ForLink.jpg">View Map</a></p>
+                </div>
+                            </div>
+                        <div class="block sm:flex sm:flex-col pb-6">
+                <div class="flex-1">
+                                        <div class="mb-4">
+                                                <a href="https://d2iw90bb10toin.cloudfront.net/11MARKETING/MARKETINGtrailMAPS/NordicMap2324ForLink.jpg" aria-label="Nordic Trail Map">
+                            <img class="w-full h-full object-cover" src="https://whitepass-cdn.nyc3.cdn.digitaloceanspaces.com/images/NordicMap2324.jpg" alt="nordic trail map">
+                        </a>
+                                            </div>
+                    <div class="prose px-6 xl:px-0">
+                        <h5>Nordic Trail Map</h5>
+                    </div>
+                </div>
+                                <div class="mt-4 px-6 xl:px-0">
+                    <p><a class="btn button-green-outline" href="https://d2iw90bb10toin.cloudfront.net/11MARKETING/MARKETINGtrailMAPS/NordicMap2324ForLink.jpg">View Map</a></p>
+                </div>
+                            </div>
+                    </div>
+            </div>
+</section>
+            <section class="side-by-side bg-wp-tan">
+    <div class="lg:flex lg:items-center">
+                <div class="lg:w-1/2">
+            <img
+    class="w-full h-full object-cover"
+    src="/img/asset/YXNzZXRzL2ltYWdlcy9FdGhhbl84MDB4NDUwLnBuZw/Ethan_800x450.png?w=1024&amp;fit=max&amp;fm=webp&amp;q=75&amp;s=03bf2c4fb4433a9b2d57e7e88ce2f865"
+     srcset="/img/asset/YXNzZXRzL2ltYWdlcy9FdGhhbl84MDB4NDUwLnBuZw/Ethan_800x450.png?w=480&amp;fit=max&amp;fm=webp&amp;q=75&amp;s=34527882fc94aa6d4800541aeeb79e23 480w, /img/asset/YXNzZXRzL2ltYWdlcy9FdGhhbl84MDB4NDUwLnBuZw/Ethan_800x450.png?w=768&amp;fit=max&amp;fm=webp&amp;q=75&amp;s=149f1323493bf85f8decbbb5e977c8d8 768w, /img/asset/YXNzZXRzL2ltYWdlcy9FdGhhbl84MDB4NDUwLnBuZw/Ethan_800x450.png?w=800&amp;fit=max&amp;fm=webp&amp;q=75&amp;s=4c243cb85d42dab59d2cbb491dc86c12 800w" sizes="(min-width: 1024px) 50vw, 100vw"      width="800" height="450"      loading="lazy" decoding="async"     alt="powder skier"
+>
+        </div>
+        <div class="lg:w-1/2">
+            <div class="p-10">
+                <div class="prose">
+                    <h4>Secure the send - buy early and save!</h4><p>White Pass sets a maximum capacity for day tickets and with variable pricing, the sooner you commit, the better the rate!  Please purchase your ticket online, in advance to guarantee your spot on the chairlift!  Weekends and holidays typically sell out, so please, plan ahead.</p>
+                </div>
+                                <p class="mt-4"><a class="btn button-green" href="https://estore.skiwhitepass.com">Purchase Lift Tickets Now</a></p>
+                            </div>
+        </div>
+            </div>
+</section>
+                                                </main>
+        <section class="since-ribbon relative bg-white overflow-hidden min-h-[14rem] sm:min-h-[15rem] lg:min-h-[17rem] flex flex-col justify-center text-center px-6 sm:px-10 lg:px-16 py-16">
+    <div class="relative z-10">
+        <h2 class="font-yumex font-extrabold uppercase tracking-wide text-wp-med-blue text-3xl sm:text-4xl lg:text-5xl leading-tight">
+            Heart, Heritage and Hospitality
+        </h2>
+        <p class="font-poppins font-bold text-wp-light-blue text-lg sm:text-xl lg:text-2xl mt-2">
+            The White Pass Difference
+        </p>
+    </div>
+    <p class="relative z-10 font-yumex font-black uppercase tracking-wider text-wp-med-blue text-base sm:text-lg mt-10 sm:mt-14
+              pr-[120px] sm:pr-[200px] lg:pr-[260px] xl:pr-0">
+        Locally Owned and Operated Since 1953
+    </p>
+    <svg></svg>
+</section>
+        <footer class="flex flex-col">
+            <div class="bg-wp-med-blue text-white">
+    <div class="container px-6 sm:px-10 lg:px-16 py-14 relative">
+        <div id="mc_embed_signup" class="mx-auto max-w-3xl text-center">
+    <h2 class="font-poppins font-bold uppercase tracking-wide text-wp-light-blue text-base mb-2">Sign Up for Daily Snow Conditions &amp; News</h2>
+    <form
+        action="https://skiwhitepass.us16.list-manage.com/subscribe/post?u=7c9281b6cfb0e556188e4c9ba&amp;id=53b1034bef"
+        method="post"
+        id="mc-embedded-subscribe-form"
+        name="mc-embedded-subscribe-form"
+        target="_blank"
+        class="flex flex-col gap-3 sm:flex-row sm:items-center"
+    >
+        <label class="sr-only" for="mce-EMAIL">Email address (required)</label>
+        <input
+            type="email"
+            name="EMAIL"
+            id="mce-EMAIL"
+            required
+            placeholder="Email address"
+            class="w-full flex-1 border border-white/40 bg-white/10 px-4 py-2.5 text-white placeholder-white/60 outline-none focus:border-wp-orange focus:ring-1 focus:ring-wp-orange"
+        >
+        <label class="sr-only" for="mce-FNAME">First name</label>
+        <input
+            type="text"
+            name="FNAME"
+            id="mce-FNAME"
+            placeholder="First name"
+            class="w-full flex-1 border border-white/40 bg-white/10 px-4 py-2.5 text-white placeholder-white/60 outline-none focus:border-wp-orange focus:ring-1 focus:ring-wp-orange"
+        >
+        <label class="sr-only" for="mce-LNAME">Last name</label>
+        <input
+            type="text"
+            name="LNAME"
+            id="mce-LNAME"
+            placeholder="Last name"
+            class="w-full flex-1 border border-white/40 bg-white/10 px-4 py-2.5 text-white placeholder-white/60 outline-none focus:border-wp-orange focus:ring-1 focus:ring-wp-orange"
+        >
+        <div class="absolute left-[-5000px]" aria-hidden="true">
+            <input type="text" name="b_7c9281b6cfb0e556188e4c9ba_c15e4b067b" tabindex="-1" value="">
+        </div>
+        <button type="submit" name="subscribe" class="btn button-orange w-full shrink-0 justify-center sm:w-auto">Subscribe</button>
+    </form>
+</div>
+        <div class="mx-auto max-w-3xl mt-10 text-center">
+            <h2 class="font-poppins font-bold uppercase tracking-wide text-wp-light-blue text-base mb-2">Connect</h2>
+                        <div class="flex items-center justify-center gap-3">
+                                <a class="flex items-center justify-center w-10 h-10 rounded-full bg-wp-light-blue hover:bg-wp-orange transition-colors" href="https://x.com/WhitePass" target="_blank" rel="noopener" aria-label="X">
+                    <svg></svg>
+                        </a>
+                                <a class="flex items-center justify-center w-10 h-10 rounded-full bg-wp-light-blue hover:bg-wp-orange transition-colors" href="https://www.instagram.com/whitepass" target="_blank" rel="noopener" aria-label="Instagram">
+                    <svg></svg>
+                        </a>
+                                <a class="flex items-center justify-center w-10 h-10 rounded-full bg-wp-light-blue hover:bg-wp-orange transition-colors" href="https://www.facebook.com/SkiWhitePass" target="_blank" rel="noopener" aria-label="Facebook">
+                    <svg></svg>
+                        </a>
+                            </div>
+                    </div>
+    </div>
+    <hr class="border-t border-white/20">
+    <div class="container px-6 sm:px-10 lg:px-16 py-14">
+        <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-[1fr_auto_1fr] lg:items-start max-w-5xl mx-auto text-center md:text-left">
+            <div>
+                <h2 class="font-poppins font-bold uppercase tracking-wide text-wp-light-blue text-base mb-4">More About Us</h2>
+                <ul class="space-y-1.5">
+                                        <li>
+                        <a class="font-poppins font-bold text-white hover:text-wp-orange" href="/the-mountain/safety">Mountain Safety</a>
+                    </li>
+                                        <li>
+                        <a class="font-poppins font-bold text-white hover:text-wp-orange" href="/the-mountain/privacy-policy">Privacy Policy</a>
+                    </li>
+                                        <li>
+                        <a class="font-poppins font-bold text-white hover:text-wp-orange" href="/the-mountain/accessibility">Accessibility</a>
+                    </li>
+                                        <li>
+                        <a class="font-poppins font-bold text-white hover:text-wp-orange" href="/the-mountain/contact-us">Contact Us</a>
+                    </li>
+                                        <li>
+                        <a class="font-poppins font-bold text-white hover:text-wp-orange" href="/the-mountain/jobs">Jobs</a>
+                    </li>
+                                    </ul>
+            </div>
+            <div class="md:text-right lg:order-3">
+                <h2 class="font-poppins font-bold uppercase tracking-wide text-wp-light-blue text-base mb-4">White Pass Ski Area</h2>
+                                <address class="not-italic font-poppins font-semibold space-y-1">
+                    <p>48935 US Hwy 12,<br>Naches, WA 98937</p>
+                                                                    <p><a class="hover:text-wp-orange" href="tel:15096723101">Main office: 509.672.3101</a></p>
+                                                                                                        </address>
+                <a class="inline-flex items-center gap-2 mt-4 font-poppins font-bold uppercase tracking-wide text-white hover:text-wp-orange" href="https://www.google.com/maps/place/White+Pass+Ski+Resort/@46.6370506,-121.3937731,17z/data=!3m1!4b1!4m5!3m4!1s0x54973b0fabf486e3:0xdf4be958f1498184!8m2!3d46.6370506!4d-121.3915844" target="_blank" rel="noopener">
+                    <svg></svg>
+                            Get Directions
+                </a>
+                            </div>
+            <div class="flex flex-col items-center gap-4 md:col-span-2 lg:col-span-1 lg:order-2 lg:self-center">
+                <a href="/" aria-label="White Pass home">
+                    <svg></svg>
+                        </a>
+                                <div class="flex flex-col items-center gap-2 max-w-xs mt-6 text-center" data-forest-service>
+                                        <img src="https://whitepass-cdn.nyc3.cdn.digitaloceanspaces.com/logos/logo-forest-service.svg" alt="U.S. Forest Service" class="h-14 w-auto brightness-0 invert">
+                                        <div class="text-xs [&_a]:underline [&_a:hover]:text-wp-orange"><p>White Pass Ski Area is operated under special use permits from the U.S. Forest Service.</p></div>
+                                    </div>
+                            </div>
+        </div>
+    </div>
+    <div class="border-t border-white/20">
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-4 p-4">
+            <a class="text-sm text-white hover:text-wp-orange" href="/">&copy; 2016-2026 White Pass Ski Area</a>
+                        <button type="button" data-consent-reopen hidden class="text-sm text-white underline hover:text-wp-orange">Cookie Preferences</button>
+                    </div>
+    </div>
+</div>
+        </footer>
+        <modal id="announcement-e00c0665-9c4b-4c21-93fb-f90720e9642c" class="modal-dialog">
+                        <div data-fragment data-fragment-type="announcement" data-url="https://skiwhitepass.com/fragments/blocks/e00c0665-9c4b-4c21-93fb-f90720e9642c/shared_component/0?id=announcement-e00c0665-9c4b-4c21-93fb-f90720e9642c&amp;placement=modal"></div>
+                    </modal>
+                                            </div>
+<div
+    data-consent-banner
+    data-consent-version="1"
+    hidden
+    role="dialog"
+    aria-label="Cookie consent"
+    class="fixed inset-x-0 bottom-0 z-50 bg-wp-med-blue shadow-[0_-4px_20px_rgba(23,41,46,0.35)]"
+>
+    <div class="container relative px-6 sm:px-10 lg:px-16 pt-10 pb-5 md:py-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+        <button type="button" data-consent-dismiss aria-label="Close" class="absolute top-3 right-4 p-1 text-white hover:text-wp-orange transition-colors">
+            <svg></svg>
+                </button>
+        <div class="prose prose-invert text-white max-w-none md:max-w-3xl">
+            <p>We use cookies to understand how the site is used and to measure our advertising. Nothing is loaded until you choose. You can change your mind at any time from the link in the footer.</p>
+                        <p class="!mb-0"><a class="text-white underline hover:text-wp-orange" href="/the-mountain/privacy-policy">Privacy Policy</a></p>
+                    </div>
+        <div class="button-row flex flex-col sm:flex-row gap-3 shrink-0">
+            <button type="button" data-consent-accept class="btn button-orange btn-sm justify-center">Accept Cookies</button>
+            <button type="button" data-consent-decline class="btn button-white-outline btn-sm justify-center">Decline</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>

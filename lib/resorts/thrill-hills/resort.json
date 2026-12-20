@@ -1,0 +1,15 @@
+{
+  "name": "Thrill Hills",
+  "url": {
+    "host": "https://skithrillhills.com",
+    "pathname": "/"
+  },
+  "tags": [
+    "North Dakota",
+    "Midwest"
+  ],
+  "ll": [
+    -97.9371,
+    46.5314
+  ]
+}

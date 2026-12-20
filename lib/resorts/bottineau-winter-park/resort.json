@@ -1,0 +1,16 @@
+{
+  "name": "Bottineau Winter Park",
+  "url": {
+    "host": "https://skibwp.com",
+    "pathname": "/conditions/"
+  },
+  "trails": true,
+  "tags": [
+    "North Dakota",
+    "Midwest"
+  ],
+  "ll": [
+    -100.472283,
+    48.950518
+  ]
+}

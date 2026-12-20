@@ -1,0 +1,1012 @@
+{
+  "name": "projects/showdown-task/databases/(default)/documents/trailstatus/current",
+  "fields": {
+    "liftsOpen": {
+      "integerValue": "4"
+    },
+    "areas": {
+      "arrayValue": {
+        "values": [
+          {
+            "mapValue": {
+              "fields": {
+                "name": {
+                  "stringValue": "Northside"
+                },
+                "runs": {
+                  "arrayValue": {
+                    "values": [
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "level": {
+                              "stringValue": "g"
+                            },
+                            "name": {
+                              "stringValue": "Prentice"
+                            },
+                            "id": {
+                              "stringValue": "prentice"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "id": {
+                              "stringValue": "golden-goose"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "name": {
+                              "stringValue": "Golden Goose"
+                            },
+                            "level": {
+                              "stringValue": "g"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "teds-tumble"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "name": {
+                              "stringValue": "Teds Tumble"
+                            },
+                            "level": {
+                              "stringValue": "g"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "level": {
+                              "stringValue": "g"
+                            },
+                            "name": {
+                              "stringValue": "Yogo"
+                            },
+                            "id": {
+                              "stringValue": "yogo"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "open": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "molly"
+                            },
+                            "level": {
+                              "stringValue": "g"
+                            },
+                            "name": {
+                              "stringValue": "Molly"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "id": {
+                              "stringValue": "sourdough-hill"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "name": {
+                              "stringValue": "Sourdough Hill"
+                            },
+                            "level": {
+                              "stringValue": "g"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Quicksilver"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "quicksilver"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "groomed": {
+                              "booleanValue": false
+                            },
+                            "name": {
+                              "stringValue": "Sluice Box"
+                            },
+                            "id": {
+                              "stringValue": "sluice-box"
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "meadows"
+                            },
+                            "name": {
+                              "stringValue": "Meadows"
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Upper Quick"
+                            },
+                            "id": {
+                              "stringValue": "upper-quick"
+                            },
+                            "groomed": {
+                              "booleanValue": false
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "name": {
+                              "stringValue": "Speculation"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "speculation"
+                            },
+                            "groomed": {
+                              "booleanValue": false
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "muley"
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "name": {
+                              "stringValue": "Muley"
+                            },
+                            "groomed": {
+                              "booleanValue": false
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "open": {
+                              "booleanValue": false
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "name": {
+                              "stringValue": "Bovey"
+                            },
+                            "id": {
+                              "stringValue": "bovey"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Poma Line"
+                            },
+                            "id": {
+                              "stringValue": "poma-line"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "mapValue": {
+              "fields": {
+                "runs": {
+                  "arrayValue": {
+                    "values": [
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Brown Eyed Queen"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "level": {
+                              "stringValue": "g"
+                            },
+                            "id": {
+                              "stringValue": "brown-eyed-queen"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "level": {
+                              "stringValue": "g"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "arkansas-traveler"
+                            },
+                            "name": {
+                              "stringValue": "Arkansas Traveler"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "pinski-pass"
+                            },
+                            "name": {
+                              "stringValue": "Pinski Pass"
+                            },
+                            "level": {
+                              "stringValue": "g"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Hall-O"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "hall-o"
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "the-george"
+                            },
+                            "name": {
+                              "stringValue": "The George"
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "name": {
+                              "stringValue": "Throck’s Mile"
+                            },
+                            "id": {
+                              "stringValue": "throck-s-mile"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "open": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "id": {
+                              "stringValue": "ripley"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "name": {
+                              "stringValue": "Ripley"
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Mizpah"
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "id": {
+                              "stringValue": "mizpah"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "name": {
+                              "stringValue": "Ski Bums Way"
+                            },
+                            "id": {
+                              "stringValue": "ski-bums-way"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Silver Horn"
+                            },
+                            "id": {
+                              "stringValue": "silver-horn"
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "name": {
+                  "stringValue": "Main Face"
+                }
+              }
+            }
+          },
+          {
+            "mapValue": {
+              "fields": {
+                "runs": {
+                  "arrayValue": {
+                    "values": [
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "id": {
+                              "stringValue": "cumberland"
+                            },
+                            "name": {
+                              "stringValue": "Cumberland"
+                            },
+                            "level": {
+                              "stringValue": "g"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "last-chance-gulch"
+                            },
+                            "name": {
+                              "stringValue": "Last Chance Gulch"
+                            },
+                            "level": {
+                              "stringValue": "g"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Kings Ridge"
+                            },
+                            "id": {
+                              "stringValue": "kings-ridge"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "name": {
+                              "stringValue": "Panhandle"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "panhandle"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Second Thought"
+                            },
+                            "id": {
+                              "stringValue": "second-thought"
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "open": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "id": {
+                              "stringValue": "frisco"
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "name": {
+                              "stringValue": "Frisco"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Ruby Gulch"
+                            },
+                            "level": {
+                              "stringValue": "b"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "groomed": {
+                              "booleanValue": true
+                            },
+                            "id": {
+                              "stringValue": "ruby-gulch"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Ruby"
+                            },
+                            "id": {
+                              "stringValue": "ruby"
+                            },
+                            "groomed": {
+                              "booleanValue": false
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Dynamite"
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "id": {
+                              "stringValue": "dynamite"
+                            },
+                            "groomed": {
+                              "booleanValue": false
+                            },
+                            "open": {
+                              "booleanValue": false
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "id": {
+                              "stringValue": "gun-barrel"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "name": {
+                              "stringValue": "Gun Barrel"
+                            },
+                            "groomed": {
+                              "booleanValue": false
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Glory Hole"
+                            },
+                            "groomed": {
+                              "booleanValue": false
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "id": {
+                              "stringValue": "glory-hole"
+                            },
+                            "open": {
+                              "booleanValue": false
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "id": {
+                              "stringValue": "geronimo"
+                            },
+                            "groomed": {
+                              "booleanValue": false
+                            },
+                            "open": {
+                              "booleanValue": false
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "name": {
+                              "stringValue": "Geronimo"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "groomed": {
+                              "booleanValue": false
+                            },
+                            "name": {
+                              "stringValue": "Good Luck"
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "id": {
+                              "stringValue": "good-luck"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "James Bond"
+                            },
+                            "groomed": {
+                              "booleanValue": false
+                            },
+                            "id": {
+                              "stringValue": "james-bond"
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "open": {
+                              "booleanValue": true
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "mapValue": {
+                          "fields": {
+                            "name": {
+                              "stringValue": "Dicks Ditch"
+                            },
+                            "id": {
+                              "stringValue": "dicks-ditch"
+                            },
+                            "level": {
+                              "stringValue": "k"
+                            },
+                            "open": {
+                              "booleanValue": false
+                            },
+                            "groomed": {
+                              "booleanValue": false
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "name": {
+                  "stringValue": "Ruby Bowl"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "at": {
+      "integerValue": "1797788976548"
+    },
+    "lifts": {
+      "arrayValue": {
+        "values": [
+          {
+            "mapValue": {
+              "fields": {
+                "close": {
+                  "stringValue": "3:30 pm"
+                },
+                "length": {
+                  "stringValue": "6,700 ft"
+                },
+                "name": {
+                  "stringValue": "Prospector"
+                },
+                "travel": {
+                  "stringValue": "12.5 min"
+                },
+                "open": {
+                  "booleanValue": true
+                },
+                "vertical": {
+                  "stringValue": "1,400 ft"
+                },
+                "id": {
+                  "stringValue": "prospector"
+                }
+              }
+            }
+          },
+          {
+            "mapValue": {
+              "fields": {
+                "close": {
+                  "stringValue": "4:00 pm"
+                },
+                "id": {
+                  "stringValue": "payload"
+                },
+                "vertical": {
+                  "stringValue": "1,100 ft"
+                },
+                "name": {
+                  "stringValue": "Payload"
+                },
+                "travel": {
+                  "stringValue": "9 min"
+                },
+                "length": {
+                  "stringValue": "4,400 ft"
+                },
+                "open": {
+                  "booleanValue": true
+                }
+              }
+            }
+          },
+          {
+            "mapValue": {
+              "fields": {
+                "travel": {
+                  "stringValue": "7.5 min"
+                },
+                "length": {
+                  "stringValue": "3,150 ft"
+                },
+                "open": {
+                  "booleanValue": true
+                },
+                "vertical": {
+                  "stringValue": "650 ft"
+                },
+                "id": {
+                  "stringValue": "caboose"
+                },
+                "name": {
+                  "stringValue": "Caboose"
+                },
+                "close": {
+                  "stringValue": "4:00 pm"
+                }
+              }
+            }
+          },
+          {
+            "mapValue": {
+              "fields": {
+                "vertical": {
+                  "stringValue": "95 ft"
+                },
+                "length": {
+                  "stringValue": "400 ft"
+                },
+                "travel": {
+                  "stringValue": "3.5 min"
+                },
+                "name": {
+                  "stringValue": "Learning Conveyor"
+                },
+                "close": {
+                  "stringValue": "4:00 pm"
+                },
+                "id": {
+                  "stringValue": "learning-conveyor"
+                },
+                "open": {
+                  "booleanValue": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "liftsTotal": {
+      "integerValue": "4"
+    },
+    "id": {
+      "stringValue": "current"
+    },
+    "total": {
+      "integerValue": "39"
+    },
+    "openCount": {
+      "integerValue": "34"
+    },
+    "groomedCount": {
+      "integerValue": "27"
+    }
+  },
+  "createTime": "2026-11-17T13:13:20.240915Z",
+  "updateTime": "2026-12-20T17:49:36.818058Z"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Granite Gorge Mountain Park",
+  "url": {
+    "host": "https://granitegorge.com",
+    "pathname": "/conditions/"
+  },
+  "trails": true,
+  "tags": [
+    "New Hampshire",
+    "New England"
+  ],
+  "ll": [
+    -72.21215,
+    42.97062
+  ]
+}
