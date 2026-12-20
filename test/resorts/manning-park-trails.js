@@ -1,179 +1,222 @@
 import trails from '../trails/index.js';
 
+// 2026-12-20: the runs come from the MtnManager iframe, graded by its sign
+// (beginner / intermediate / advanced).
 trails('manning-park', [
   {
-    'name': 'Novice Area',
-    'status': 'closed',
-    'level': 'green'
+    name: 'Wagon Trail',
+    status: 'open',
+    level: 'green',
+    grade: 'Beginner'
   },
   {
-    'name': 'Wagon Trail',
-    'status': 'closed',
-    'level': 'green'
+    name: 'Old Wagon Trail',
+    status: 'open',
+    level: 'green',
+    grade: 'Beginner'
   },
   {
-    'name': 'Crossover',
-    'status': 'closed',
-    'level': 'green'
+    name: 'Back Bowl',
+    status: 'open',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'The Loop',
-    'status': 'closed',
-    'level': 'green'
+    name: 'Munchers Delight',
+    status: 'open',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Tower 6',
-    'status': 'closed',
-    'level': 'blue'
+    name: 'Blue Streak',
+    status: 'open',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Junction',
-    'status': 'closed',
-    'level': 'green'
+    name: 'Race Course',
+    status: 'open',
+    level: 'blue',
+    grade: 'Intermediate'
   },
   {
-    'name': 'Old Wagon Trail',
-    'status': 'closed',
-    'level': 'green'
+    name: 'Blue Face',
+    status: 'open',
+    level: 'blue',
+    grade: 'Intermediate'
   },
   {
-    'name': 'Horseshoe',
-    'status': 'closed',
-    'level': 'green'
+    name: 'Horseshoe',
+    status: 'open',
+    level: 'green',
+    grade: 'Beginner'
   },
   {
-    'name': 'Blue Face',
-    'status': 'closed',
-    'level': 'blue'
+    name: "Hokey's Hollow",
+    status: 'open',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Featherstone Special',
-    'status': 'closed',
-    'level': 'blue'
+    name: 'Tree Well',
+    status: 'open',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Orange Streak',
-    'status': 'closed',
-    'level': 'blue'
+    name: 'Loop',
+    status: 'open',
+    level: 'green',
+    grade: 'Beginner'
   },
   {
-    'name': 'Featherstone',
-    'status': 'closed',
-    'level': 'blue'
+    name: 'Cross Over',
+    status: 'open',
+    level: 'green',
+    grade: 'Beginner'
   },
   {
-    'name': 'Mogul Hill',
-    'status': 'closed',
-    'level': 'blue'
+    name: 'Junction',
+    status: 'open',
+    level: 'green',
+    grade: 'Beginner'
   },
   {
-    'name': 'Coming Home',
-    'status': 'closed',
-    'level': 'blue'
+    name: 'Chit-Chat',
+    status: 'open',
+    level: 'blue',
+    grade: 'Intermediate'
   },
   {
-    'name': 'Fool Hen Run',
-    'status': 'closed',
-    'level': 'blue'
+    name: 'Gravity Bowl',
+    status: 'open',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Shadow',
-    'status': 'closed',
-    'level': 'blue'
+    name: 'Big Spruce',
+    status: 'open',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Race Course',
-    'status': 'closed',
-    'level': 'blue'
+    name: 'Gully',
+    status: 'open',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Back Bowl',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Orange Streak',
+    status: 'open',
+    level: 'blue',
+    grade: 'Intermediate'
   },
   {
-    'name': 'Blue Streak',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Tower Six',
+    status: 'open',
+    level: 'blue',
+    grade: 'Intermediate'
   },
   {
-    'name': 'Big Spruce',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Mogul Hill',
+    status: 'open',
+    level: 'blue',
+    grade: 'Intermediate'
   },
   {
-    'name': 'Snag',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Featherstone',
+    status: 'open',
+    level: 'blue',
+    grade: 'Intermediate'
   },
   {
-    'name': 'Lower Snag',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Featherstone Special',
+    status: 'open',
+    level: 'blue',
+    grade: 'Intermediate'
   },
   {
-    'name': 'Timber Cruise',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Shadow',
+    status: 'open',
+    level: 'blue',
+    grade: 'Intermediate'
   },
   {
-    'name': 'Gravity Bowl',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Coming Home',
+    status: 'open',
+    level: 'blue',
+    grade: 'Intermediate'
   },
   {
-    'name': "Hokey's Hollow",
-    'status': 'closed',
-    'level': 'black'
+    name: 'Fool Hen',
+    status: 'open',
+    level: 'blue',
+    grade: 'Intermediate'
   },
   {
-    'name': "Muncher's Delight",
-    'status': 'closed',
-    'level': 'black'
+    name: 'Timber Cruise',
+    status: 'open',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Treewell',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Snag',
+    status: 'open',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Gully',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Lower Snag',
+    status: 'closed',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Apple Bowl',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Sun Step Traverse',
+    status: 'closed',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Sunstep',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Sun Step',
+    status: 'closed',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Chit-chat',
-    'status': 'closed',
-    'level': 'blue'
+    name: 'Apple Bowl',
+    status: 'closed',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Sun Step Traverse',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Out Apple Bowl',
+    status: 'closed',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Outer Apple Bowl',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Apple Bowl Hike',
+    status: 'closed',
+    level: 'black',
+    grade: 'Advanced'
   },
   {
-    'name': 'Apple Bowl Hike',
-    'status': 'closed',
-    'level': 'black'
+    name: 'Handle Tow',
+    status: 'open',
+    level: 'green',
+    grade: 'Beginner'
   },
   {
-    'name': 'Tree Island',
-    'status': 'closed',
-    'level': 'green'
+    name: 'T-Bar',
+    status: 'open',
+    level: 'green',
+    grade: 'Beginner'
+  },
+  {
+    name: 'Whiskey Jack Carpet',
+    status: 'open',
+    level: 'green',
+    grade: 'Beginner'
   }
-]);
+], { example: 'manning-park-mtn-runs' });
