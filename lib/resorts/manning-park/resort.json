@@ -4,6 +4,13 @@
     "host": "https://manningpark.com",
     "pathname": "/weather-webcams-trail-stats/"
   },
+  "dataUrl": {
+    "host": "https://manningpark.mtnmanager.net",
+    "pathname": "/_mtn/snow-report",
+    "query": {
+      "sections": "lifts"
+    }
+  },
   "tags": [
     "British Columbia"
   ],
@@ -13,5 +20,11 @@
   ],
   "twitter": "Manningpark",
   "opening": "2021-12-22",
-  "trails": true
+  "trails": {
+    "host": "https://manningpark.mtnmanager.net",
+    "pathname": "/_mtn/snow-report",
+    "query": {
+      "sections": "runs"
+    }
+  }
 }

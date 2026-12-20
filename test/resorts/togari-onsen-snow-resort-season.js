@@ -49,3 +49,29 @@ test('togari: from December the board publishes even with last season period', a
   assert.equal(out.trails.length, 17);
   assert.ok(Object.values(out.lifts).every(s => s === 'closed'));
 });
+
+// 2026-12-20 capture of the togari_ski_2026 redesign: section#status with an
+// h4 'Lifts' / 'Courses' and li.is-off rows per field, and the Operating
+// Period in words (December 19, 2026 - March 28, 2027). Before opening every
+// row is closed; the board must still publish all 4 lifts and 17 courses.
+test('togari: reads the 2026 redesign', async () => {
+  const out = await parseAt('2026-12-20T03:00:00Z', 'togari-onsen-snow-resort-2026-12');
+  assert.deepEqual(out.lifts, {
+    'Earth Top Lift': 'closed',
+    'Earth Tail Lift': 'closed',
+    'Sky Top Lift': 'closed',
+    'Sky Tail Lift': 'closed'
+  });
+  assert.equal(out.trails.length, 17);
+  assert.ok(out.trails.every(t => t.status === 'closed'));
+  const wing = out.trails.find(t => t.name === 'Wing Line');
+  assert.equal(wing.level, 'black');
+  assert.equal(out.trails.find(t => t.name === 'Dragon Park').level, 'terrainPark');
+});
+
+test('togari: the redesign keeps the season gate (words, not dots)', async () => {
+  assert.deepEqual(await parseAt('2027-05-01T03:00:00Z', 'togari-onsen-snow-resort-2026-12'), {
+    lifts: {},
+    trails: []
+  });
+});
