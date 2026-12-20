@@ -1,8 +1,8 @@
 {
   "name": "Les Gets (Portes du Soleil)",
   "url": {
-    "host": "https://www.portesdusoleil.com",
-    "pathname": "/en-hiver/pistes-et-remontees-mecaniques/les-gets/"
+    "host": "https://www.lesgets.com",
+    "pathname": "/live/"
   },
   "trails": true,
   "tags": [

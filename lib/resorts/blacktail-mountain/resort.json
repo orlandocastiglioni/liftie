@@ -1,12 +1,17 @@
 {
   "name": "Blacktail Mountain",
   "url": {
-    "host": "https://blacktailmountain.com",
-    "pathname": "/snow-report/"
+    "host": "https://adventure.blacktailmountain.com",
+    "pathname": "/mountain-report/"
   },
-  "trails": true,
-  "no": {
-    "lifts": true
+  "api": {
+    "host": "https://adventure.blacktailmountain.com",
+    "pathname": "/wp-json/blacktail/v1/mountain-report"
+  },
+  "trails": {
+    "host": "https://adventure.blacktailmountain.com",
+    "pathname": "/wp-json/blacktail/v1/mountain-report",
+    "json": true
   },
   "tags": [
     "Montana"
